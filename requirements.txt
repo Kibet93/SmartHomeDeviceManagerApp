@@ -1,0 +1,9 @@
+# Smart Home Device Manager Requirements
+
+# JAC Language (Jac)
+# Install from: https://www.jac-lang.org/
+# Or using pip:
+jaclang>=0.7.0
+
+# Optional: For Python API wrapper
+# No additional requirements needed for basic functionality
